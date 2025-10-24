@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.lec.Makebill">
+    <children>
+        <Pane prefHeight="400.0" prefWidth="206.0" style="-fx-border-color: darkblue; -fx-border-width: 5px; -fx-background-color: darkblue;">
+            <children>
+                <Button fx:id="BTviewcast" layoutX="39.0" layoutY="159.0" mnemonicParsing="false" onAction="#butronviewcastomer" prefHeight="25.0" prefWidth="118.0" style="-fx-background-color: white;" text="View cust" textFill="#212122">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+                <Button fx:id="BTmakebill" layoutX="39.0" layoutY="200.0" mnemonicParsing="false" onAction="#buttonmakebill" prefHeight="25.0" prefWidth="118.0" style="-fx-background-color: white;" text="Make bill" textFill="#242425">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+                <Button fx:id="BTaddstuff" layoutX="39.0" layoutY="241.0" mnemonicParsing="false" onAction="#buttonaddstaff" prefHeight="25.0" prefWidth="118.0" style="-fx-background-color: white;" text="Add staff" textFill="#2d2e2f">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+                <Button fx:id="BTlogout" layoutX="39.0" layoutY="281.0" mnemonicParsing="false" onAction="#buttonlogout" prefHeight="25.0" prefWidth="118.0" style="-fx-background-color: white;" text="Log Out" textFill="#232425">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+                <ImageView fitHeight="99.0" fitWidth="112.0" layoutX="51.0" layoutY="6.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../../../images/images.png" />
+                    </image>
+                </ImageView>
+                <Label layoutX="26.0" layoutY="113.0" text="User Deshboard" textFill="#ebe3e3">
+                    <font>
+                        <Font name="System Bold" size="20.0" />
+                    </font>
+                </Label>
+            </children>
+        </Pane>
+        <Pane layoutX="206.0" prefHeight="400.0" prefWidth="394.0" style="-fx-border-color: darkblue; -fx-border-width: 5px;">
+            <children>
+                <Label layoutX="108.0" layoutY="14.0" prefHeight="52.0" prefWidth="183.0" text="Bill Maker" textFill="#0542ab">
+                    <font>
+                        <Font size="30.0" />
+                    </font>
+                </Label>
+                <Label layoutX="35.0" layoutY="113.0" prefHeight="17.0" prefWidth="99.0" text="username">
+                    <font>
+                        <Font name="System Bold" size="19.0" />
+                    </font>
+                </Label>
+                <Label layoutX="40.0" layoutY="285.0" prefHeight="28.0" prefWidth="137.0" text="Amount to pay">
+                    <font>
+                        <Font name="System Bold" size="19.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="TXamoutn" layoutX="197.0" layoutY="285.0" onAction="#amount" promptText="M0.00" style="-fx-background-color: white; -fx-border-color: blue;" />
+                <Button fx:id="BTaddbill" layoutX="134.0" layoutY="340.0" mnemonicParsing="false" onAction="#buttonaddbill" prefHeight="28.0" prefWidth="118.0" style="-fx-background-color: black;" text="Add bill" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+            <TableView layoutX="191.0" layoutY="95.0" prefHeight="164.0" prefWidth="183.0">
+              <columns>
+                <TableColumn prefWidth="124.0" text="select customer" />
+              </columns>
+            </TableView>
+            </children></Pane>
+    </children>
+</AnchorPane>

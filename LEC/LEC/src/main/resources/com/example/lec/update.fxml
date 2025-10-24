@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.lec.Update">
+    <children>
+        <Pane prefHeight="400.0" prefWidth="206.0" style="-fx-border-color: darkblue; -fx-border-width: 5px; -fx-background-color: darkblue;">
+            <children>
+                <ImageView fitHeight="99.0" fitWidth="112.0" layoutX="51.0" layoutY="6.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../../../images/images.png" />
+                    </image>
+                </ImageView>
+                <Label layoutX="26.0" layoutY="113.0" text="User Deshboard" textFill="#fcfcfc">
+                    <font>
+                        <Font name="System Bold" size="20.0" />
+                    </font>
+                </Label>
+                <Button fx:id="BTbill" layoutX="39.0" layoutY="159.0" mnemonicParsing="false" onAction="#butttonbillpage" prefHeight="25.0" prefWidth="118.0" style="-fx-background-color: white;" text="Bill" textFill="#072f9e">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+                <Button fx:id="BTpast" layoutX="39.0" layoutY="200.0" mnemonicParsing="false" onAction="#pasttrasection" prefHeight="25.0" prefWidth="118.0" style="-fx-background-color: white;" text="Past transection" textFill="#072f9e">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+                <Button fx:id="BTupdate" layoutX="39.0" layoutY="241.0" mnemonicParsing="false" onAction="#Update" prefHeight="25.0" prefWidth="118.0" style="-fx-background-color: white;" text="Update" textFill="#072f9e">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+                <Button fx:id="BTlogout" layoutX="39.0" layoutY="281.0" mnemonicParsing="false" onAction="#buttonlogout" prefHeight="25.0" prefWidth="118.0" style="-fx-background-color: white;" text="Log Out" textFill="#072f9e">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+            </children>
+        </Pane>
+        <Pane layoutX="206.0" prefHeight="400.0" prefWidth="394.0" style="-fx-border-color: darkblue; -fx-border-width: 5px;">
+            <children>
+                <Label layoutX="91.0" layoutY="14.0" prefHeight="52.0" prefWidth="223.0" text="Update Profile" textFill="#0542ab">
+                    <font>
+                        <Font size="30.0" />
+                    </font>
+                </Label>
+                <Button fx:id="BTmakeupdate" layoutX="138.0" layoutY="317.0" mnemonicParsing="false" onAction="#buttonmakeupdate" prefHeight="25.0" prefWidth="118.0" style="-fx-background-color: blue;" text="Save updates" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+            <Label layoutX="49.0" layoutY="98.0" prefHeight="17.0" prefWidth="99.0" text="Username">
+               <font>
+                  <Font size="20.0" />
+               </font>
+            </Label>
+            <Label layoutX="50.0" layoutY="202.0" prefHeight="17.0" prefWidth="99.0" text="Place">
+               <font>
+                  <Font size="20.0" />
+               </font>
+            </Label>
+            <TextField fx:id="TXnamechange" layoutX="48.0" layoutY="138.0" onAction="#changename" prefHeight="25.0" prefWidth="259.0" />
+            <TextField fx:id="TXchangeplace" layoutX="48.0" layoutY="243.0" onAction="#changeplace" prefHeight="25.0" prefWidth="259.0" />
+            </children></Pane>
+    </children>
+</AnchorPane>

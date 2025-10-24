@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.lec.Staffdeshboard">
+    <children>
+        <Pane prefHeight="400.0" prefWidth="206.0" style="-fx-border-color: darkblue; -fx-border-width: 5px; -fx-background-color: darkblue;">
+            <children>
+                <ImageView fitHeight="99.0" fitWidth="112.0" layoutX="51.0" layoutY="6.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../../../images/images.png" />
+                    </image>
+                </ImageView>
+                <Label layoutX="26.0" layoutY="113.0" text="User Deshboard" textFill="#fcfcfc">
+                    <font>
+                        <Font name="System Bold" size="20.0" />
+                    </font>
+                </Label>
+                <Button fx:id="BTviewcastomer" layoutX="39.0" layoutY="159.0" mnemonicParsing="false" onAction="#buttonviewcastomer" prefHeight="25.0" prefWidth="118.0" style="-fx-background-color: white;" text="View cast" textFill="#1e1e1e">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+                <Button fx:id="BTpast" layoutX="39.0" layoutY="200.0" mnemonicParsing="false" onAction="#pasttrasection" prefHeight="25.0" prefWidth="118.0" style="-fx-background-color: white;" text="Make bill" textFill="#111111">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+                <Button fx:id="BTupdate" layoutX="39.0" layoutY="241.0" mnemonicParsing="false" onAction="#Update" prefHeight="25.0" prefWidth="118.0" style="-fx-background-color: white;" text="Add staff" textFill="#0d0d0d">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+                <Button fx:id="BTlogout" layoutX="39.0" layoutY="281.0" mnemonicParsing="false" onAction="#buttonlogout" prefHeight="25.0" prefWidth="118.0" style="-fx-background-color: white;" text="Log Out" textFill="#0d0d0d">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+            </children>
+        </Pane>
+        <Pane layoutX="206.0" prefHeight="400.0" prefWidth="394.0" style="-fx-border-color: darkblue; -fx-border-width: 5px;">
+            <children>
+                <Label layoutX="85.0" layoutY="14.0" prefHeight="52.0" prefWidth="227.0" text="Cutomer details" textFill="#0542ab">
+                    <font>
+                        <Font name="System Bold" size="24.0" />
+                    </font>
+                </Label>
+            <TableView fx:id="TBdisplsycust" layoutX="27.0" layoutY="94.0" onSort="#tabledisplaycustomer" prefHeight="200.0" prefWidth="227.0">
+              <columns>
+                <TableColumn prefWidth="75.0" text="Username" />
+                <TableColumn prefWidth="75.0" text="Address" />
+                  <TableColumn prefWidth="75.0" text="Amout" />
+              </columns>
+            </TableView>
+            <Button fx:id="BTdelete" alignment="BOTTOM_CENTER" layoutX="112.0" layoutY="335.0" mnemonicParsing="false" onAction="#buttondeleterecord" prefHeight="25.0" prefWidth="99.0" style="-fx-background-color: black;" text="Delete" textFill="#f2f2f2">
+               <font>
+                  <Font size="13.0" />
+               </font></Button>
+            </children></Pane>
+    </children>
+</AnchorPane>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<Pane fx:id="background" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: white; -fx-border-style: solid; -fx-border-width: 5px; -fx-border-color: darkblue;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.lec.HelloController">
+   <children>
+      <ImageView fx:id="logo" fitHeight="76.0" fitWidth="249.0" layoutX="35.0" layoutY="18.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/logo.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="LBlogin" layoutX="216.0" layoutY="97.0" text="LOG-IN" textFill="#00378a">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <RadioButton fx:id="RDcustomer" layoutX="149.0" layoutY="252.0" mnemonicParsing="false" onAction="#buttonSelectPosition" prefHeight="21.0" prefWidth="105.0" text="Customer">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="RDstuff" layoutX="284.0" layoutY="252.0" mnemonicParsing="false" onAction="#buttonSelectPosition" prefHeight="21.0" prefWidth="96.0" text="Staff">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </RadioButton>
+      <Label fx:id="LBusername" layoutX="21.0" layoutY="159.0" prefHeight="21.0" prefWidth="87.0" text="Username">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="LBpassword" layoutX="21.0" layoutY="204.0" prefHeight="21.0" prefWidth="74.0" text="Password">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <PasswordField fx:id="TXpassword" layoutX="140.0" layoutY="202.0" prefHeight="25.0" prefWidth="257.0" style="-fx-border-color: grey;" />
+      <Button fx:id="BTlogin" layoutX="140.0" layoutY="317.0" mnemonicParsing="false" onAction="#buttonLogin" prefHeight="25.0" prefWidth="117.0" style="-fx-background-color: black;" text="Log-In" textFill="WHITE">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="BTregister" layoutX="397.0" layoutY="348.0" mnemonicParsing="false" onAction="#ButtonRegisterPage" prefHeight="25.0" prefWidth="117.0" style="-fx-background-color: transparent;" text="Register" underline="true">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Button>
+      <TextField fx:id="TXusername" layoutX="140.0" layoutY="157.0" prefHeight="25.0" prefWidth="257.0" style="-fx-border-color: gre;" />
+   </children>
+</Pane>
